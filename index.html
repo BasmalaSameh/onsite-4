@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Onsite-4</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+    }
+  </script>
+</head>
+<body class="bg-white dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-500">
+  <nav class="w-full flex items-center justify-between px-8 py-5 bg-white/80 dark:bg-gray-900/90 backdrop-blur-md sticky top-0 z-50 shadow">
+      <div class="flex items-center gap-8">
+        <img src="download (6).png" class="h-11 block dark:hidden">
+        <img src="download (7).png" class="h-11 hidden dark:block">
+        <div class="flex gap-6 items-center font-semibold">
+          <p class="text-blue-600 dark:text-blue-400 border-b-2 border-blue-600 dark:border-blue-400 cursor-pointer hover:text-blue-500 transition">Home</p>
+          <p class="hover:text-blue-500 transition cursor-pointer">Features</p>
+          <p class="hover:text-blue-500 transition cursor-pointer">Screenshot</p>
+          <p class="hover:text-blue-500 transition cursor-pointer">Pricing</p>
+          <p class="hover:text-blue-500 transition cursor-pointer">Contact</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-4">
+        <label class="inline-flex items-center cursor-pointer">
+          <input type="checkbox" id="darkToggle" class="sr-only peer">
+          <div class="w-14 h-7 bg-gray-300 dark:bg-gray-700 rounded-full peer-checked:bg-blue-600 relative after:content-[''] after:absolute after:top-0.5 after:left-0.5 after:bg-white after:w-6 after:h-6 after:rounded-full after:transition-all after:duration-300 peer-checked:after:translate-x-7 shadow"></div>
+        </label>
+        <button class="bg-gray-200 dark:bg-gray-700 hover:scale-105 shadow hover:shadow-xl transition text-gray-900 dark:text-white px-6 py-2 rounded">
+          Login
+        </button>
+        <button class="bg-blue-600 dark:bg-blue-500 hover:bg-blue-700 hover:scale-110 shadow-lg hover:shadow-blue-500/50 transition text-white px-6 py-2 rounded">
+          Sign Up
+        </button>
+      </div>
+  </nav>
+  <script>
+    let toggle = document.getElementById('darkToggle');
+    if(localStorage.getItem('darkMode') === 'true'){
+      document.documentElement.classList.add('dark');
+      toggle.checked = true;
+    }
+    toggle.addEventListener('change', () => {
+      document.documentElement.classList.toggle('dark');
+      localStorage.setItem('darkMode', toggle.checked);
+    });
+  </script>
+  <section class="flex flex-col-reverse md:flex-row items-center justify-between px-10 md:px-20 py-20">
+    <div class="max-w-xl space-y-6">
+      <h1 class="text-4xl md:text-5xl font-bold text-gray-800 dark:text-white leading-snug">
+        Manage Your Activity <br> With <span class="text-blue-600">Appexy</span>
+      </h1>
+      <p class="text-gray-600 dark:text-gray-300">
+        The ultimate management platform built to boost your productivity, simplify your workflow, and make your life easier.
+      </p>
+      <div class="flex gap-4">
+        <a href="#" class="px-6 py-3 bg-blue-600 text-white rounded-md hover:bg-blue-700 hover:scale-110 shadow-lg hover:shadow-blue-500/50 transition">
+          <i class="fa-solid fa-rocket mr-1"></i> Get Started Today
+        </a>
+        <a href="#" class="px-6 py-3 border border-gray-400 text-gray-700 dark:text-gray-200 dark:border-gray-500 rounded-md hover:bg-gray-200 dark:hover:bg-gray-800 hover:scale-105 transition">
+          <i class="fa-solid fa-download mr-1"></i> Download App
+        </a>
+      </div>
+    </div>
+    <div class="mt-10 md:mt-0 md:w-1/2">
+      <img src="hero-2-img.e00536899165fc0261f3.png" class="w-full max-w-sm mx-auto rounded-2xl shadow-2xl hover:scale-105 transition duration-500">
+    </div>
+  </section>
+  <section class="bg-white dark:bg-gray-950 py-20 px-6 md:px-20">
+    <div class="text-center mb-14">
+      <p class="text-sm text-gray-500 dark:text-gray-400 uppercase tracking-wide">
+        Our Features
+      </p>
+      <h2 class="text-4xl font-bold text-gray-800 dark:text-white mt-2">
+        Smart Solutions For Busy People
+      </h2>
+      <p class="text-gray-500 dark:text-gray-300 mt-4 max-w-xl mx-auto">
+        We provide tools that help you stay ahead, stay organized, and stay powerful.
+      </p>
+    </div>
+    <div class="flex flex-col-reverse md:flex-row items-center justify-between gap-10">
+      <div class="flex justify-center md:justify-start gap-6 md:w-1/2">
+        <img src="features-1.bc7b2e31dc2030c17a64.png" class="w-full md:w-72 rounded-xl shadow-xl hover:scale-105 transition duration-500">
+      </div>
+      <div class="md:w-1/2 space-y-6">
+        <h3 class="text-3xl font-semibold text-gray-800 dark:text-white">
+          Discover your destination
+        </h3>
+        <p class="text-gray-600 dark:text-gray-300">
+          Explore professional functionality designed to transform your experience.
+        </p>
+        <div class="flex items-start gap-4 group">
+          <span class="p-3 rounded-full bg-blue-600 text-white shadow-lg group-hover:scale-125 transition">
+            <i class="fa-solid fa-flag"></i>
+          </span>
+          <p class="text-gray-700 dark:text-gray-300">
+            Powerful navigation control with smooth performance.
+          </p>
+        </div>
+        <div class="flex items-start gap-4 group">
+          <span class="p-3 rounded-full bg-blue-600 text-white shadow-lg group-hover:scale-125 transition">
+            <i class="fa-solid fa-book"></i>
+          </span>
+          <p class="text-gray-700 dark:text-gray-300">
+            Clean structured workflow and easy-to-use design.
+          </p>
+        </div>
+        <div class="flex items-start gap-4 group">
+          <span class="p-3 rounded-full bg-blue-600 text-white shadow-lg group-hover:scale-125 transition">
+            <i class="fa-solid fa-lock"></i>
+          </span>
+          <p class="text-gray-700 dark:text-gray-300">
+            Strong secured system to keep your data safe.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+<section class="py-16 px-4 max-w-7xl mx-auto text-center">
+  <h3 class="text-sm uppercase text-gray-500 dark:text-gray-400">Our Pricing</h3>
+  <h2 class="text-3xl md:text-4xl font-bold mb-2 text-gray-800 dark:text-white">Pricing Plan</h2>
+  <p class="text-sm text-gray-500 dark:text-gray-400 mb-10 max-w-2xl mx-auto">
+    Sed ut perspiciatis unde omnis iste natus error voluptatem accusantium doloremque rem aperiam.
+  </p>
+  <div class="inline-flex mb-12 border rounded-full overflow-hidden dark:border-gray-700">
+    <button class="px-6 py-2 bg-blue-600 text-white font-semibold hover:bg-blue-700 transition">Monthly</button>
+    <button class="px-6 py-2 text-gray-700 dark:text-gray-300 hover:text-blue-500 transition">Yearly</button>
+  </div>
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+    <div class="border rounded-xl shadow-md p-8 dark:bg-gray-800 dark:border-gray-700 hover:scale-105 transition transform">
+      <h3 class="text-lg font-semibold mb-2 text-gray-800 dark:text-white">Free</h3>
+      <div class="text-blue-600 text-3xl font-bold mb-1">
+        $0.00<span class="text-base font-normal text-gray-500 dark:text-gray-400">/Month</span>
+      </div>
+      <ul class="mt-6 space-y-3 text-left text-gray-700 dark:text-gray-300">
+        <li><i class="fas fa-check text-blue-500 mr-2"></i>3 Projects</li>
+        <li><i class="fas fa-database text-blue-500 mr-2"></i>50GB Storage</li>
+        <li><i class="fas fa-users text-blue-500 mr-2"></i>Unlimited Contacts</li>
+        <li><i class="fas fa-globe text-blue-500 mr-2"></i>5 Domains</li>
+        <li><i class="fas fa-headset text-blue-500 mr-2"></i>Free Support <span class="text-red-500 font-bold">24/7</span></li>
+      </ul>
+      <button class="mt-6 w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 rounded-lg transition">Choose Plan</button>
+    </div>
+    <div class="relative border-2 border-blue-600 rounded-xl shadow-lg p-8 dark:bg-gray-800 dark:border-blue-500 hover:scale-105 transition transform">
+      <div class="absolute -top-3 right-4 bg-pink-600 text-white text-xs px-2 py-1 rounded-full">Most Popular</div>
+      <h3 class="text-lg font-semibold mb-2 text-gray-800 dark:text-white">Standard</h3>
+      <div class="text-blue-600 text-3xl font-bold mb-1">
+        $29.00<span class="text-base font-normal text-gray-500 dark:text-gray-400">/Month</span>
+      </div>
+      <ul class="mt-6 space-y-3 text-left text-gray-700 dark:text-gray-300">
+        <li><i class="fas fa-check text-blue-500 mr-2"></i>10 Projects</li>
+        <li><i class="fas fa-database text-blue-500 mr-2"></i>1TB Storage</li>
+        <li><i class="fas fa-users text-blue-500 mr-2"></i>Unlimited Contacts</li>
+        <li><i class="fas fa-globe text-blue-500 mr-2"></i>12 Domains</li>
+        <li><i class="fas fa-headset text-blue-500 mr-2"></i>Free Support <span class="text-red-500 font-bold">24/7</span></li>
+      </ul>
+      <button class="mt-6 w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 rounded-lg transition">Choose Plan</button>
+    </div>
+
+    <!-- Enterprise Plan -->
+    <div class="border rounded-xl shadow-md p-8 dark:bg-gray-800 dark:border-gray-700 hover:scale-105 transition transform">
+      <h3 class="text-lg font-semibold mb-2 text-gray-800 dark:text-white">Enterprise</h3>
+      <div class="text-blue-600 text-3xl font-bold mb-1">
+        $49.00<span class="text-base font-normal text-gray-500 dark:text-gray-400">/Month</span>
+      </div>
+      <ul class="mt-6 space-y-3 text-left text-gray-700 dark:text-gray-300">
+        <li><i class="fas fa-check text-blue-500 mr-2"></i>20 Projects</li>
+        <li><i class="fas fa-database text-blue-500 mr-2"></i>2.5TB Storage</li>
+        <li><i class="fas fa-users text-blue-500 mr-2"></i>Unlimited Contacts</li>
+        <li><i class="fas fa-globe text-blue-500 mr-2"></i>18 Domains</li>
+        <li><i class="fas fa-headset text-blue-500 mr-2"></i>Free Support <span class="text-red-500 font-bold">24/7</span></li>
+      </ul>
+      <button class="mt-6 w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 rounded-lg transition">Choose Plan</button>
+    </div>
+  </div>
+</section>
+<section class="max-w-7xl mx-auto py-16 px-6">
+  <div class="text-center mb-10">
+    <h3 class="text-sm uppercase text-gray-500 dark:text-gray-400">Our <span class="font-bold">Contact Us</span></h3>
+    <h2 class="text-3xl font-bold text-gray-800 dark:text-white">Get in Touch</h2>
+    <p class="text-sm text-gray-500 dark:text-gray-400 mt-2 max-w-2xl mx-auto">
+      Sed ut perspiciatis unde omnis iste natus error voluptatem accusantium doloremque rem aperiam.
+    </p>
+  </div>
+  <div class="grid md:grid-cols-2 gap-10 items-start">
+    <div>
+      <div class="flex items-center mb-6">
+        <img src="https://cdn-icons-png.flaticon.com/512/4712/4712027.png" alt="Bot Icon" class="w-10 h-10 mr-3">
+        <h3 class="text-2xl font-semibold text-gray-800 dark:text-white">Say Hello!</h3>
+      </div>
+      <div class="mb-6">
+        <div class="flex items-center text-blue-600 mb-1">
+          <i class="fas fa-envelope mr-2"></i><span class="font-semibold">Email</span>
+        </div>
+        <p class="text-sm ml-6">wexy1@gmail.com</p>
+        <p class="text-sm ml-6">wexy2@gmail.com</p>
+      </div>
+      <div class="mb-6">
+        <div class="flex items-center text-blue-600 mb-1">
+          <i class="fas fa-phone-alt mr-2"></i><span class="font-semibold">Phone</span>
+        </div>
+        <p class="text-sm ml-6">(+01) 1234 5678 00</p>
+        <p class="text-sm ml-6">(+01) 1234 5678 90</p>
+      </div>
+      <div class="mb-6">
+        <div class="flex items-center text-blue-600 mb-1">
+          <i class="fas fa-map-marker-alt mr-2"></i><span class="font-semibold">Address</span>
+        </div>
+        <p class="text-sm ml-6"><span class="font-medium text-blue-500">New York Office</span><br>331 Maple Street, Monroe Avenue, CA 90017</p>
+        <p class="text-sm ml-6 mt-2"><span class="font-medium text-blue-500">Anguilla Office</span><br>2118 Bird Spring, Creek Road, TX 77388</p>
+      </div>
+    </div>
+    <form id="contactForm" onsubmit="return validateForm()" class="bg-white dark:bg-gray-800 p-8 rounded-lg shadow-md">
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+    <div class="relative">
+      <input type="text" name="firstName" placeholder="Your first name..." class="w-full px-4 py-2 border rounded dark:bg-gray-900 dark:border-gray-700 dark:text-white">
+      <p class="text-red-500 text-sm mt-1 hidden"></p>
+    </div>
+    <div class="relative">
+      <input type="text" name="lastName" placeholder="Your last name..." class="w-full px-4 py-2 border rounded dark:bg-gray-900 dark:border-gray-700 dark:text-white">
+      <p class="text-red-500 text-sm mt-1 hidden"></p>
+    </div>
+  </div>
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+    <div class="relative">
+      <input type="email" name="email" placeholder="Your email..." class="w-full px-4 py-2 border rounded dark:bg-gray-900 dark:border-gray-700 dark:text-white">
+      <p class="text-red-500 text-sm mt-1 hidden"></p>
+    </div>
+    <div class="relative">
+      <input type="text" name="phone" placeholder="Phone number..." class="w-full px-4 py-2 border rounded dark:bg-gray-900 dark:border-gray-700 dark:text-white">
+      <p class="text-red-500 text-sm mt-1 hidden"></p>
+    </div>
+  </div>
+  <div class="relative mb-4">
+    <input type="text" name="subject" placeholder="Subject..." class="w-full px-4 py-2 border rounded dark:bg-gray-900 dark:border-gray-700 dark:text-white">
+    <p class="text-red-500 text-sm mt-1 hidden"></p>
+  </div>
+  <div class="relative mb-6">
+    <textarea name="message" rows="5" placeholder="Your message..." class="w-full px-4 py-2 border rounded dark:bg-gray-900 dark:border-gray-700 dark:text-white"></textarea>
+    <p class="text-red-500 text-sm mt-1 hidden"></p>
+  </div>
+  <button type="submit" class="bg-pink-600 hover:bg-pink-700 text-white font-semibold px-6 py-2 rounded shadow transition flex items-center justify-center">
+    SEND MESSAGE <i class="fas fa-paper-plane ml-2"></i>
+  </button>
+</form>
+<script>
+function validateForm(){
+  let form = document.getElementById('contactForm');
+  let isValid = true;
+  let inputs = form.querySelectorAll('input, textarea');
+
+  for(let i=0; i<inputs.length; i++){
+    inputs[i].classList.remove('border-red-500');
+    inputs[i].nextElementSibling.classList.add('hidden');
+  }
+
+  let firstName = form.firstName.value.trim();
+  let lastName = form.lastName.value.trim();
+  let email = form.email.value.trim();
+  let phone = form.phone.value.trim();
+  let subject = form.subject.value.trim();
+  let message = form.message.value.trim();
+
+  if(firstName === "") { 
+    form.firstName.classList.add('border-red-500'); 
+    form.firstName.nextElementSibling.textContent = "First name is required.";
+    form.firstName.nextElementSibling.classList.remove('hidden');
+    isValid = false; 
+  }
+  if(lastName === "") { 
+    form.lastName.classList.add('border-red-500'); 
+    form.lastName.nextElementSibling.textContent = "Last name is required.";
+    form.lastName.nextElementSibling.classList.remove('hidden');
+    isValid = false; 
+  }
+  let emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  if(!emailRegex.test(email)){ 
+    form.email.classList.add('border-red-500'); 
+    form.email.nextElementSibling.textContent = "Enter a valid email.";
+    form.email.nextElementSibling.classList.remove('hidden');
+    isValid = false; 
+  }
+  let phoneRegex = /^[0-9]{8,15}$/;
+  if(!phoneRegex.test(phone)){ 
+    form.phone.classList.add('border-red-500'); 
+    form.phone.nextElementSibling.textContent = "Enter a valid phone number (8-15 digits).";
+    form.phone.nextElementSibling.classList.remove('hidden');
+    isValid = false; 
+  }
+  if(subject === "") { 
+    form.subject.classList.add('border-red-500'); 
+    form.subject.nextElementSibling.textContent = "Subject is required.";
+    form.subject.nextElementSibling.classList.remove('hidden');
+    isValid = false; 
+  }
+  if(message === "") { 
+    form.message.classList.add('border-red-500'); 
+    form.message.nextElementSibling.textContent = "Message is required.";
+    form.message.nextElementSibling.classList.remove('hidden');
+    isValid = false; 
+  }
+
+  return isValid;
+}
+</script>
+  </div>
+</section>
+<footer class="bg-gray-800 dark:bg-gray-900 text-gray-300 dark:text-gray-400 py-12">
+  <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-5 gap-10 text-sm">
+    <div>
+      <h2 class="text-white text-xl font-bold mb-3 flex items-center">
+        <i class="fas fa-window-restore mr-2"></i> WEXY
+      </h2>
+      <p class="mb-1">WEXY@gmail.com</p>
+      <p class="mb-3">+2012-345-6789</p>
+      <h3 class="text-white font-semibold mb-2">Follow Us</h3>
+      <div class="flex space-x-3">
+        <a href="#" class="text-gray-300 hover:text-white"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="text-gray-300 hover:text-white"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="text-gray-300 hover:text-white"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" class="text-gray-300 hover:text-white"><i class="fab fa-skype"></i></a>
+      </div>
+    </div>
+    <div>
+      <h4 class="text-white font-semibold mb-3">About Us</h4>
+      <ul class="space-y-2 text-gray-300">
+        <li><a href="#" class="hover:text-white">Support Center</a></li>
+        <li><a href="#" class="hover:text-white">Customer Support</a></li>
+        <li><a href="#" class="hover:text-white">About Us</a></li>
+        <li><a href="#" class="hover:text-white">Copyright</a></li>
+        <li><a href="#" class="hover:text-white">Popular Campaign</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="text-white font-semibold mb-3">Our Information</h4>
+      <ul class="space-y-2 text-gray-300">
+        <li><a href="#" class="hover:text-white">Return Policy</a></li>
+        <li><a href="#" class="hover:text-white">Privacy Policy</a></li>
+        <li><a href="#" class="hover:text-white">Terms & Conditions</a></li>
+        <li><a href="#" class="hover:text-white">Site Map</a></li>
+        <li><a href="#" class="hover:text-white">Store Hours</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="text-white font-semibold mb-3">My Account</h4>
+      <ul class="space-y-2 text-gray-300">
+        <li><a href="#" class="hover:text-white">Press Inquiries</a></li>
+        <li><a href="#" class="hover:text-white">Social Media Directories</a></li>
+        <li><a href="#" class="hover:text-white">Images & B-roll</a></li>
+        <li><a href="#" class="hover:text-white">Permissions</a></li>
+        <li><a href="#" class="hover:text-white">Speaker Requests</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="text-white font-semibold mb-3">Policy</h4>
+      <ul class="space-y-2 text-gray-300">
+        <li><a href="#" class="hover:text-white">Application Security</a></li>
+        <li><a href="#" class="hover:text-white">Software Principles</a></li>
+        <li><a href="#" class="hover:text-white">Unwanted Software Policy</a></li>
+        <li><a href="#" class="hover:text-white">Responsible Supply Chain</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<footer class="text-center py-6 border-t dark:border-gray-700">
+  <p class="text-sm text-gray-600 dark:text-gray-400">
+    © 2026 Appexy. All Rights Reserved.
+  </p>
+</footer>
+</body>
+</html>
